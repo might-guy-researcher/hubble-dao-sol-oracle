@@ -1,0 +1,11 @@
+{
+  "name": "hubble-dao-sol-oracle",
+  "private": true,
+  "type": "module",
+  "scripts": { "calc": "node calc.mjs" },
+  "dependencies": {
+    "@kamino-finance/scope-sdk": "*",
+    "@solana/kit": "*",
+    "decimal.js": "*"
+  }
+}
